@@ -1,0 +1,14 @@
+{
+  "name": "server-789",
+  "version": "1.0.0",
+  "description": "Node.js server chạy cổng 789 hỗ trợ tiếng Việt",
+  "main": "server.js",
+  "scripts": {
+    "start": "chcp 65001 && node server.js",
+    "dev": "chcp 65001 && node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
